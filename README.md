@@ -1,13 +1,13 @@
 # CarOK – seu imóvel rural regularizado em um clique
 
-O CarOK explica ao produtor rural, em linguagem simples, as notificações do **Cadastro Ambiental Rural (CAR)** e repete o aviso até ele tocar em **"SIM, recebi e entendi"**. Proposta para o **InovaCAR – Desafio 1** (apoiar produtores rurais na retificação do CAR).
+O CarOK explica ao produtor rural, em linguagem simples, as notificações do **Cadastro Ambiental Rural (CAR)** e repete o aviso até ele tocar em **"Clique no SIM, recebi e entendi"**. Proposta para o **InovaCAR – Desafio 1** (apoiar produtores rurais na retificação do CAR).
 
 O CarOK **não substitui** o SICAR nem o aplicativo Meu Imóvel Rural. Ele aproxima o produtor da notificação e o orienta a procurar a CATI ou um técnico.
 
 ## O que faz (Fase 1)
 
 - Cadastro de um ou mais imóveis pelo número do CAR, com um apelido.
-- Leitura do **PDF da notificação** no próprio celular (pdf.js). O aplicativo encontra o número do CAR, o prazo e os assuntos da notificação (12 tipos), e o produtor ou o técnico confere.
+- Leitura do **PDF da notificação** no próprio celular (pdf.js). O aplicativo encontra o número do CAR, o prazo e os assuntos da notificação (11 tipos), e o produtor ou o técnico confere.
 - Aviso em linguagem simples: o que aconteceu, por que é importante, prazo, o que fazer e onde buscar ajuda.
 - **Botão "Ouvir este aviso"** (leitura em voz do navegador, pt-BR).
 - O aviso **volta a aparecer** sempre que o aplicativo é aberto, até a confirmação (2º aviso, 3º aviso…).

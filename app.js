@@ -87,7 +87,7 @@ const TELAS = {
       <p>Receba no celular qualquer aviso que o CAR enviar sobre o seu imóvel, explicado de um jeito simples.</p>
       <div class="espaco"></div>
       <button type="button" class="btn" data-acao="ir-cadastro">Começar</button>
-      <button type="button" class="btn secundario" data-acao="exemplo">Ver um exemplo</button>
+      <button type="button" class="btn secundario" data-acao="exemplo">Ver como funciona</button>
     </div>`;
   },
 
@@ -121,7 +121,7 @@ const TELAS = {
         : pend.length ? '<span class="selo">Aviso lido</span>' : '<span class="selo">Tudo certo</span>';
       const lista = pend.map(a => {
         const p = textoPrazo(a);
-        return `<li><button type="button" class="btn ${a.confirmado ? 'secundario' : 'alerta'} pequeno" data-acao="ver-aviso" data-id="${a.id}">${esc(txt(a).nome)}${a.prazo ? ` – ${esc(p.resto.toLowerCase())}` : ''}</button></li>`;
+        return `<li><button type="button" class="btn ${a.confirmado ? 'secundario' : 'alerta'} pequeno" data-acao="ver-aviso" data-id="${a.id}">${esc(txt(a).nome)}</button></li>`;
       }).join('');
       return `<section class="cartao ${novos.length ? 'pendente' : ''}" aria-label="${esc(im.apelido)}">
         <div class="linha"><div><div class="nome">${esc(im.apelido)}</div><div class="car">CAR ${esc(im.car)}</div></div>${selo}</div>
@@ -184,9 +184,9 @@ const TELAS = {
     const { im, a } = r; const x = txt(a); const p = textoPrazo(a);
     const n = a.vistas || 1;
     const repetido = !a.confirmado && n >= 2;
-    const titulo = a.confirmado ? 'Aviso: seu CAR tem pendência a ser resolvida'
-      : repetido ? `${n}º aviso: seu CAR ainda tem pendência a ser resolvida` : 'Aviso: seu CAR tem pendência a ser resolvida';
-    const cabeca = repetido ? `${n}º aviso do CAR` : 'Aviso do CAR';
+    const titulo = a.confirmado ? 'Aviso: seu CAR tem pendência a ser regularizada'
+      : repetido ? '2º aviso: seu CAR ainda tem pendência a ser regularizada' : 'Aviso: seu CAR tem pendência a ser regularizada';
+    const cabeca = repetido ? '2º aviso do CAR' : 'Aviso do CAR';
     const blocoFazer = `<div class="caixa borda"><h2 class="dica" style="align-items:center">${IC.conversa}<span>${a.exemplo ? 'Resposta da CATI (exemplo)' : 'O que fazer'}</span></h2><p class="pre">${esc(x.fazer)}</p></div>`;
     const ajuda = `<div class="caixa verde"><h2>Onde buscar ajuda</h2><p>${esc(TEXTOS.onde_buscar_ajuda)}</p></div>`;
     const prazo = `<div class="caixa prazo"><span>${esc(p.curto)}</span><strong>${esc(p.resto)}</strong></div>`;
@@ -196,8 +196,8 @@ const TELAS = {
          <div class="caixa"><div class="bloco"><h2>O que aconteceu</h2><p>${esc(x.aconteceu)}</p></div><div class="bloco"><h2>Por que é importante</h2><p>${esc(x.importante)}</p></div></div>
          ${prazo}${blocoFazer}${ajuda}`;
     const rodape = a.confirmado
-      ? `<button type="button" class="btn" data-acao="resolvido" data-id="${a.id}">A CATI ou o técnico já resolveu</button>`
-      : `<button type="button" class="btn" data-acao="confirmar" data-id="${a.id}">Clik no SIM, recebi e entendi</button>`;
+      ? `<button type="button" class="btn" data-acao="resolvido" data-id="${a.id}">A pendência já foi regularizada</button>`
+      : `<button type="button" class="btn" data-acao="confirmar" data-id="${a.id}">Clique no SIM, recebi e entendi</button>`;
     return `<div class="tela-aviso ${repetido ? 'repetido' : ''}" style="flex:1;display:flex;flex-direction:column">
       <div class="topo"><button type="button" class="icone-btn" data-acao="fechar-aviso" data-id="${a.id}" aria-label="${a.confirmado ? 'Voltar' : 'Fechar sem confirmar'}" style="color:var(--laranja)">${IC.voltar}</button>${LOGO('')}<span class="cabeca">${esc(cabeca)} · ${esc(im.apelido)}</span></div>
       <div class="corpo">
@@ -217,7 +217,7 @@ const TELAS = {
       <div class="ok-icones">${LOGO('CarOK').replace('width="56" height="56"', 'width="96" height="96"')}<div class="circulo-ok">${IC.ok}</div></div>
       <h1 tabindex="-1">Obrigado!</h1>
       <p class="frase">O senhor recebeu e entendeu o aviso.</p>
-      <div class="caixa verde"><p>Agora compareça na CATI ou procure um técnico${p && r.a.prazo ? ` até <strong>${dataBR(r.a.prazo)}</strong>` : ''} para resolver a pendência.</p></div>
+      <div class="caixa verde"><p>Agora compareça na CATI ou procure um técnico${p && r.a.prazo ? ` até <strong>${dataBR(r.a.prazo)}</strong>` : ''} para regularizar a pendência.</p></div>
       <div class="espaco"></div>
       <button type="button" class="btn" data-acao="${mais ? 'proximo-aviso' : 'voltar-imoveis'}">${mais ? 'Ver o próximo aviso' : 'Voltar aos meus imóveis'}</button>
     </div>`;
@@ -228,7 +228,7 @@ const TELAS = {
     return `<div class="corpo centro">
       <div class="ok-icones">${LOGO('CarOK').replace('width="56" height="56"', 'width="96" height="96"')}<div class="circulo-ok">${IC.ok}</div></div>
       <h1 tabindex="-1">Pronto!</h1>
-      <p class="frase">Agora o senhor resolveu essa pendência${r ? ` do ${esc(r.im.apelido)}` : ''}.</p>
+      <p class="frase">Essa pendência${r ? ` do ${esc(r.im.apelido)}` : ''} foi regularizada.</p>
       <p>A correção foi feita pela CATI ou pelo profissional.</p>
       <div class="caixa verde"><p>Mas deve ficar atento às próximas notificações do CarOK.</p></div>
       <div class="espaco"></div>
@@ -255,10 +255,10 @@ const TELAS = {
       <div class="caixa verde"><h2>Seus dados</h2><p>Os imóveis e as notificações ficam guardados só neste celular. Nada é enviado pela internet.</p></div>
       <label class="check"><input type="checkbox" data-entrada="letra" ${d.letraGrande ? 'checked' : ''}>Letra maior</label>
       <a class="btn secundario" href="https://www.car.gov.br" target="_blank" rel="noopener">Abrir o site oficial do CAR</a>
-      <button type="button" class="btn secundario" data-acao="exemplo">Ver um exemplo</button>
+      <button type="button" class="btn secundario" data-acao="exemplo">Ver como funciona</button>
       <div class="espaco"></div>
       <button type="button" class="btn-link" data-acao="apagar">Apagar todos os dados deste celular</button>
-      <p class="ajuda">CarOK – código aberto. Versão 1.0 (Fase 1: leitura do PDF da notificação).</p>
+      <p class="ajuda">CarOK – código aberto. Versão 1.1 (Fase 1: leitura do PDF da notificação).</p>
     </div>`;
   }
 };
@@ -295,7 +295,7 @@ function falar(id) {
   if (falando) { pararFala(); desenhar(false); return; }
   const r = acharAviso(ler(), id); if (!r) return;
   const x = txt(r.a); const p = textoPrazo(r.a);
-  const texto = ['Aviso: seu CAR tem pendência a ser resolvida.', x.frase, 'O que aconteceu:', x.aconteceu, 'Por que é importante:', x.importante, p.fala,
+  const texto = ['Aviso: seu CAR tem pendência a ser regularizada.', x.frase, 'O que aconteceu:', x.aconteceu, 'Por que é importante:', x.importante, p.fala,
     r.a.exemplo ? 'Resposta da CATI:' : 'O que fazer:', x.fazer.replace(/•/g, ''), 'Onde buscar ajuda:', TEXTOS.onde_buscar_ajuda].join(' ');
   const u = new SpeechSynthesisUtterance(texto);
   u.lang = 'pt-BR'; u.rate = 0.95;
@@ -336,8 +336,8 @@ const ACOES = {
     mostrar({ nome: 'recebido', id: el.dataset.id });
   },
   'proximo-aviso': () => { const p = avisosPendentes(ler()); mostrar(p.length ? { nome: 'aviso', id: p[0].a.id } : { nome: 'imoveis' }); },
-  'resolvido': el => mostrar({ nome: 'pergunta', titulo: 'Pendência resolvida?', texto: 'A CATI ou o técnico já resolveu esta pendência no sistema do CAR?',
-    sim: 'resolvido-sim', nao: 'ver-aviso', id: el.dataset.id, voltar: 'voltar-imoveis', rotuloSim: 'Sim, já foi resolvida', rotuloNao: 'Ainda não' }),
+  'resolvido': el => mostrar({ nome: 'pergunta', titulo: 'Pendência regularizada?', texto: 'Esta pendência já foi regularizada no sistema do CAR, pela CATI ou pelo técnico?',
+    sim: 'resolvido-sim', nao: 'ver-aviso', id: el.dataset.id, voltar: 'voltar-imoveis', rotuloSim: 'Sim, já foi regularizada', rotuloNao: 'Ainda não' }),
   'resolvido-sim': el => {
     const d = ler(); const r = acharAviso(d, el.dataset.id);
     if (r) { r.a.resolvido = true; r.a.resolvidoEm = new Date().toISOString(); gravar(d); }

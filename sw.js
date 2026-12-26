@@ -1,5 +1,5 @@
 // Guarda os arquivos do CarOK no celular para ele abrir sem internet.
-const VERSAO = 'carok-1.0.1';
+const VERSAO = 'carok-1.1.0';
 const ARQUIVOS = [
   './', 'index.html', 'manifest.webmanifest', 'estilo.css', 'app.js', 'leitor.js', 'avisos.json',
   'logo.webp', 'icone-192.png', 'icone-512.png', 'icone-mascara-512.png', 'apple-touch-icon.png',

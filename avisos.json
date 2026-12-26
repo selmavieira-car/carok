@@ -4,7 +4,11 @@
   "tipos": {
     "sobreposicao": {
       "nome": "Sobreposição com outro imóvel",
-      "palavras": ["sobreposicao", "sobreposto", "sobreposta"],
+      "palavras": [
+        "sobreposicao",
+        "sobreposto",
+        "sobreposta"
+      ],
       "frase": "Seu imóvel está sobreposto (em cima) a outro imóvel.",
       "aconteceu": "No mapa do CAR, um pedaço do seu imóvel está sobreposto (em cima) ao imóvel de um vizinho ou a outra área cadastrada.",
       "importante": "Enquanto isso não for resolvido, o seu CAR não pode ser aprovado.",
@@ -19,21 +23,27 @@
     },
     "consolidada": {
       "nome": "Área consolidada",
-      "palavras": ["area consolidada", "uso consolidado", "area rural consolidada"],
-      "frase": "Uma parte do seu imóvel está sem dizer o que existe nela.",
-      "aconteceu": "No mapa do CAR, uma parte do seu imóvel ficou sem dizer se ali é pasto, lavoura ou mata.",
-      "importante": "Sem essa informação, o sistema entende que a mata foi tirada depois de julho de 2008. Isso pode obrigar o senhor a recuperar a área, e o seu CAR não pode ser aprovado.",
-      "fazer": "Se essa área já era pasto ou lavoura antes de julho de 2008, ela é área consolidada (uso antigo). Compareça na CATI ou procure um técnico para marcar isso no mapa do CAR. Leve fotos antigas, notas de venda da produção ou outro papel que mostre que a área já era usada.",
-      "segundo": "Uma parte do seu imóvel continua sem dizer o que existe nela."
+      "palavras": [
+        "area consolidada",
+        "uso consolidado",
+        "area rural consolidada"
+      ],
+      "frase": "O CAR precisa confirmar o uso antigo de uma parte do seu imóvel.",
+      "aconteceu": "A análise do CAR encontrou uma parte do seu imóvel em que o uso da terra precisa ser confirmado. Pode ser uma área que ficou sem dizer se é pasto, lavoura ou mata, ou uma área marcada como \"uso antigo\" (área consolidada) que precisa ser comprovada.",
+      "importante": "Área que já era usada antes de 22 de julho de 2008 (pasto, lavoura) é área consolidada e tem regras mais leves para recuperar a mata. Se isso não for confirmado, o senhor pode ter que recuperar mais área do que precisaria.",
+      "fazer": "Separe o que mostre que a área já era usada antes de julho de 2008: fotos antigas, notas de venda da produção, documentos do sítio. Compareça na CATI ou procure um técnico para conferir e corrigir no mapa do CAR.",
+      "segundo": "O uso antigo de uma parte do seu imóvel continua sem ser confirmado no CAR."
     },
     "reserva": {
       "nome": "Proposta de Reserva Legal",
-      "palavras": ["reserva legal"],
-      "frase": "A Reserva Legal do seu imóvel precisa ser resolvida.",
+      "palavras": [
+        "reserva legal"
+      ],
+      "frase": "A Reserva Legal do seu imóvel precisa ser regularizada.",
       "aconteceu": "A análise do CAR apontou um problema na Reserva Legal do seu imóvel. Ela pode estar menor do que a lei pede ou desenhada no lugar errado.",
-      "importante": "Enquanto a Reserva Legal não estiver resolvida, o seu CAR não pode ser aprovado. Mas nem sempre é preciso ter os 20%.",
+      "importante": "Enquanto a Reserva Legal não estiver regularizada, o seu CAR não pode ser aprovado. Mas nem sempre é preciso ter os 20%.",
       "fazer": "A Reserva Legal do seu imóvel pode ser resolvida de jeitos diferentes:\n• Se o seu imóvel tinha até 4 módulos fiscais em julho de 2008, a proposta de Reserva Legal pode ser feita com a mata nativa que já existia naquela época.\n• Se a mata foi tirada quando a lei da época permitia, pode ser que o senhor não precise plantar de novo.\n• Nos outros casos, será preciso plantar a mata em uma parte do seu imóvel ou compensar em outra área.\nPor isso é importante o senhor comparecer na CATI ou procurar um técnico para saber como poderá ser a sua proposta de Reserva Legal.",
-      "segundo": "A Reserva Legal do seu imóvel continua sem ser resolvida.",
+      "segundo": "A Reserva Legal do seu imóvel continua pendente de regularização.",
       "exemplo": {
         "frase": "A Reserva Legal do seu imóvel está menor do que 20% da área.",
         "aconteceu": "No mapa do CAR, a Reserva Legal proposta tem 1,5 hectare. Isso é menos do que 20% da área do seu imóvel (4 hectares)."
@@ -41,52 +51,86 @@
     },
     "vegetacao": {
       "nome": "Vegetação nativa",
-      "palavras": ["vegetacao nativa", "remanescente de vegetacao"],
-      "frase": "O desenho da mata do seu imóvel está diferente da imagem de satélite.",
-      "aconteceu": "No mapa do CAR, a mata do seu imóvel foi desenhada de um jeito diferente do que mostra a imagem de satélite do governo.",
+      "palavras": [
+        "vegetacao nativa",
+        "remanescente de vegetacao"
+      ],
+      "frase": "O desenho da mata do seu imóvel está diferente da base de referência do CAR.",
+      "aconteceu": "No mapa do CAR, a mata do seu imóvel foi desenhada de um jeito diferente da base de referência do CAR.",
       "importante": "O desenho da mata no CAR precisa ser igual ao que existe de verdade no imóvel. Enquanto isso não for corrigido, o seu CAR não pode ser aprovado.",
       "fazer": "Compareça na CATI ou procure um técnico para corrigir o desenho da mata no mapa do CAR. Se alguma parte da mata não existe mais, conte isso ao técnico: ele vai explicar o que precisa ser feito.",
-      "segundo": "O desenho da mata do seu imóvel continua diferente da imagem de satélite."
+      "segundo": "O desenho da mata do seu imóvel continua diferente da base de referência do CAR."
     },
     "hidrografia": {
       "nome": "Rios, córregos e nascentes",
-      "palavras": ["hidrografia", "curso d'agua", "curso dagua", "cursos d'agua", "nascente", "massa d'agua"],
-      "frase": "Os rios, córregos ou nascentes do seu imóvel estão diferentes no mapa do CAR.",
-      "aconteceu": "No mapa do CAR, os rios, córregos, nascentes ou represas do seu imóvel não batem com o mapa do governo.",
+      "palavras": [
+        "hidrografia",
+        "curso d'agua",
+        "curso dagua",
+        "cursos d'agua",
+        "nascente",
+        "massa d'agua",
+        "olho d'agua",
+        "olhos d'agua"
+      ],
+      "frase": "Os rios, córregos, nascentes e olhos d'água do seu imóvel precisam ser verificados.",
+      "aconteceu": "No mapa do CAR, os rios, córregos, nascentes, olhos d'água ou represas do seu imóvel não batem com a base de referência do CAR.",
       "importante": "A posição da água define a faixa de mata que precisa ficar na beira (APP). Enquanto isso não for corrigido, o seu CAR não pode ser aprovado.",
-      "fazer": "Compareça na CATI ou procure um técnico para conferir e corrigir no mapa do CAR onde ficam os rios, córregos, nascentes e represas do seu imóvel.",
-      "segundo": "Os rios, córregos ou nascentes do seu imóvel continuam diferentes no mapa do CAR."
+      "fazer": "Compareça na CATI ou procure um técnico para conferir e corrigir no mapa do CAR onde ficam os rios, córregos, nascentes, olhos d'água e represas do seu imóvel.",
+      "segundo": "Os rios, córregos, nascentes e olhos d'água do seu imóvel continuam pendentes de verificação."
     },
     "app": {
-      "nome": "Recuperar a mata na beira da água (APP)",
-      "palavras": ["preservacao permanente", "recomposicao de app", "recomposicao da app", " app "],
-      "frase": "A mata na beira da água (APP) do seu imóvel precisa ser recuperada.",
-      "aconteceu": "A análise do CAR mostrou que uma parte da Área de Preservação Permanente (APP), que é a faixa de mata na beira de rios, nascentes e represas, está sem mata.",
+      "nome": "Recuperar a mata na beira do rio ou córrego e em volta de nascentes e olhos d'água (APP)",
+      "palavras": [
+        "preservacao permanente",
+        "recomposicao de app",
+        "recomposicao da app",
+        " app "
+      ],
+      "frase": "A mata da APP do seu imóvel precisa ser recuperada.",
+      "aconteceu": "A análise do CAR mostrou que uma parte da Área de Preservação Permanente (APP), que é a faixa de mata na beira de rios e córregos e em volta de nascentes, olhos d'água e represas, está sem mata.",
       "importante": "Essa faixa precisa ser recuperada. A largura que precisa ser recuperada depende do tamanho do seu imóvel.",
       "fazer": "Compareça na CATI ou procure um técnico. Ele vai dizer qual faixa precisa ser recuperada no seu imóvel e como fazer isso.",
-      "segundo": "A mata na beira da água (APP) do seu imóvel continua sem ser recuperada."
+      "segundo": "A mata da APP do seu imóvel continua sem ser recuperada."
     },
     "prada": {
       "nome": "Projeto de recuperação (PRADA) e Termo de Compromisso",
-      "palavras": ["prada", "projeto de recomposicao"],
-      "frase": "É preciso fazer o projeto para recuperar a mata e assinar o Termo de Compromisso.",
+      "palavras": [
+        "prada",
+        "projeto de recomposicao"
+      ],
+      "frase": "É preciso fazer o projeto para recuperar a mata e assinar o Termo de Compromisso para que seu imóvel fique regularizado.",
       "aconteceu": "O seu imóvel tem área de mata para recuperar. Para isso, é preciso apresentar um projeto de recuperação, chamado PRADA, e assinar um Termo de Compromisso.",
       "importante": "Sem o projeto e o Termo de Compromisso, o seu CAR não fica regularizado.",
       "fazer": "Procure um técnico para fazer o projeto de recuperação (PRADA). Em caso de dúvida, compareça na CATI.",
       "segundo": "O projeto de recuperação (PRADA) e o Termo de Compromisso do seu imóvel continuam pendentes."
     },
     "documentacao": {
-      "nome": "Documentos",
-      "palavras": ["documentacao", "documento comprobatorio", "documentos comprobatorios", "anexar documento", "envio de documento"],
-      "frase": "Falta documento no seu CAR, ou algum documento está com problema.",
-      "aconteceu": "A análise do CAR pediu documentos do imóvel ou do proprietário, como a matrícula do imóvel ou o documento de posse.",
-      "importante": "Sem esses documentos, o seu CAR não pode ser aprovado.",
-      "fazer": "Separe os documentos do imóvel (matrícula, escritura ou documento de posse) e os seus documentos pessoais. Compareça na CATI ou procure um técnico para enviar.",
-      "segundo": "Os documentos do seu CAR continuam pendentes."
+      "nome": "Documentos e endereço",
+      "palavras": [
+        "documentacao",
+        "documento comprobatorio",
+        "documentos comprobatorios",
+        "anexar documento",
+        "envio de documento",
+        "endereco desatualizado",
+        "atualizar o endereco",
+        "atualizacao de endereco",
+        "atualizacao do endereco"
+      ],
+      "frase": "Falta de documento no seu CAR. Algum documento ou dado declarado pode estar incorreto.",
+      "aconteceu": "A análise do CAR pediu documentos do imóvel ou do proprietário, como a matrícula do imóvel ou o documento de posse, ou a atualização de dados, como o endereço para correspondência.",
+      "importante": "Sem esses documentos e dados corretos, o seu CAR não pode ser aprovado. E, com o endereço errado, o senhor pode não receber os avisos do CAR.",
+      "fazer": "Separe os documentos do imóvel (matrícula, escritura ou documento de posse), os seus documentos pessoais e um comprovante de endereço. Compareça na CATI ou procure um técnico para enviar.",
+      "segundo": "Os documentos ou dados do seu CAR continuam pendentes."
     },
     "duplicado": {
       "nome": "Cadastro duplicado",
-      "palavras": ["duplicado", "duplicidade", "cadastro em duplicidade"],
+      "palavras": [
+        "duplicado",
+        "duplicidade",
+        "cadastro em duplicidade"
+      ],
       "frase": "O seu imóvel foi cadastrado mais de uma vez no CAR.",
       "aconteceu": "O sistema encontrou mais de um cadastro no CAR para o mesmo imóvel.",
       "importante": "O imóvel só pode ter um cadastro. Enquanto isso não for resolvido, o seu CAR não pode ser aprovado.",
@@ -94,38 +138,42 @@
       "segundo": "O seu imóvel continua cadastrado mais de uma vez no CAR."
     },
     "compromissos": {
-      "nome": "Compromisso ambiental não informado",
-      "palavras": ["tcra", "termo de compromisso de recuperacao", "compromisso nao declarado", "compromissos nao declarados"],
-      "frase": "Um compromisso ambiental do seu imóvel não foi informado no CAR.",
-      "aconteceu": "O seu imóvel tem um Termo de Compromisso (TC) ou um Termo de Compromisso de Recuperação Ambiental (TCRA) assinado, e isso não foi informado no CAR.",
-      "importante": "Todo compromisso assinado precisa constar no CAR. Enquanto isso não for corrigido, o seu CAR não pode ser aprovado.",
-      "fazer": "Separe a cópia do Termo de Compromisso. Compareça na CATI ou procure um técnico para informar no CAR.",
-      "segundo": "O compromisso ambiental do seu imóvel continua sem ser informado no CAR."
-    },
-    "endereco": {
-      "nome": "Endereço desatualizado",
-      "palavras": ["endereco desatualizado", "atualizar o endereco", "atualizacao de endereco", "atualizacao do endereco"],
-      "frase": "O endereço no seu CAR está desatualizado.",
-      "aconteceu": "O endereço para correspondência que está no seu CAR precisa ser atualizado.",
-      "importante": "Com o endereço errado, o senhor pode não receber os avisos do CAR.",
-      "fazer": "Compareça na CATI ou procure um técnico para atualizar o seu endereço no CAR.",
-      "segundo": "O endereço no seu CAR continua desatualizado."
+      "nome": "Compromisso ou auto de infração não informado",
+      "palavras": [
+        "tcra",
+        "termo de compromisso de recuperacao",
+        "compromisso nao declarado",
+        "compromissos nao declarados",
+        "auto de infracao",
+        " aia "
+      ],
+      "frase": "Um compromisso ou auto de infração ambiental do seu imóvel não foi informado no CAR.",
+      "aconteceu": "O seu imóvel tem um Termo de Compromisso (TC), um Termo de Compromisso de Recuperação Ambiental (TCRA) ou um Auto de Infração Ambiental (AIA), e isso não foi informado no CAR.",
+      "importante": "Todo compromisso assinado e todo auto de infração precisam constar no CAR. Enquanto isso não for corrigido, o seu CAR não pode ser aprovado.",
+      "fazer": "Separe a cópia do Termo de Compromisso ou do Auto de Infração. Compareça na CATI ou procure um técnico para informar no CAR.",
+      "segundo": "O compromisso ou auto de infração ambiental do seu imóvel continua sem ser informado no CAR."
     },
     "dinamizada": {
-      "nome": "Resposta à análise do governo",
-      "palavras": ["analise dinamizada", "retificacao dinamizada", "aceite", "aceitar o resultado", "resultado da analise"],
-      "frase": "O governo propôs correções no mapa do seu imóvel e precisa da sua resposta.",
-      "aconteceu": "O sistema do CAR comparou o mapa do seu imóvel com imagens de satélite e propôs correções. O senhor precisa dizer se aceita ou não essas correções.",
-      "importante": "Sem a sua resposta, o seu CAR não pode seguir na análise.",
-      "fazer": "Não aceite nem recuse sem entender. Leve a notificação à CATI ou a um técnico para conferir as correções antes de responder.",
-      "segundo": "O CAR continua esperando a sua resposta sobre as correções no mapa do seu imóvel."
+      "nome": "Resposta da análise do CAR",
+      "palavras": [
+        "analise dinamizada",
+        "retificacao dinamizada",
+        "aceite",
+        "aceitar o resultado",
+        "resultado da analise"
+      ],
+      "frase": "O seu CAR passou por uma análise dinamizada e precisa da sua resposta.",
+      "aconteceu": "O sistema do CAR analisou o seu imóvel de forma automática (análise dinamizada), usando a base de referência, sem a avaliação de um técnico. Com isso, mudou o desenho de rios, nascentes, APP, mata e áreas de uso antigo.",
+      "importante": "Se o senhor concordar com as mudanças, precisa responder que sim. Se não concordar, o seu CAR vai para a análise de um técnico.",
+      "fazer": "Antes de responder, leve a notificação à CATI ou a um técnico para conferir as mudanças.",
+      "segundo": "O CAR continua esperando a sua resposta sobre a análise dinamizada do seu imóvel."
     },
     "outro": {
       "nome": "Outra pendência",
       "palavras": [],
       "frase": "O CAR enviou uma notificação sobre o seu imóvel.",
       "aconteceu": "A análise do CAR apontou uma pendência no cadastro do seu imóvel.",
-      "importante": "Enquanto a pendência não for resolvida, o seu CAR não pode ser aprovado.",
+      "importante": "Enquanto a pendência não for regularizada, o seu CAR não pode ser aprovado.",
       "fazer": "Leve a notificação à CATI ou a um técnico para saber o que precisa ser feito.",
       "segundo": "O seu CAR continua com pendência."
     }
